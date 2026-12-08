@@ -6,7 +6,7 @@ authors:
 
 # Agentic editing of terminal screencasts
 
-[asciinema](https://asciinema.org/) is naturally suited to agentic screencast editing. A `.cast` recording is plain text (JSON Lines), one event per line of the form `[interval, code, data]`, where `interval` is seconds since the previous event. Editing reduces to arithmetic on those intervals (and optionally to substitution on the payloads, e.g. for redaction), so a small tool can expose trimming, speeding, and cutting as cheap operations that a language model can reason about and combine.
+[asciinema](https://asciinema.org/) recordings are easy for an agent to edit. A `.cast` recording is plain text (JSON Lines), one event per line of the form `[interval, code, data]`, where `interval` is seconds since the previous event. Editing reduces to arithmetic on those intervals (and optionally to substitution on the payloads, e.g. for redaction), so a small tool can expose trimming, speeding, and cutting as cheap operations that a language model can reason about and combine.
 
 As a demonstration, I recorded an ~85-minute Claude Code session running an ML fine-tuning task with the [ml-research plugin](https://github.com/krasserm/ml-plugins) and turned it into a 40-second GIF of the highlights without leaving Claude Code. The edit was driven by short natural-language instructions and one custom skill ([`cast-edit`](https://gist.github.com/krasserm/d745bd99013da875258dd495bf967a2d)) that wraps the format with a small [Python tool](https://gist.github.com/krasserm/d745bd99013da875258dd495bf967a2d#file-castedit-py).
 
