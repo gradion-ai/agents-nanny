@@ -1,5 +1,6 @@
 ---
 date: 2025-08-06
+draft: true
 authors:
   - martin
 categories:
